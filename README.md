@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-- 💼 Currently working as an **Associate Software Engineer Intern**
+- 💼 Currently working as an **Associate Software Engineer**
 - ⚙️ Building scalable backend systems, payment microservices & APIs
 - 🤖 Passionate about AI/ML, LLM Applications, Backend Engineering & Data Systems
 - 📚 Interested in:
