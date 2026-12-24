@@ -1,7 +1,7 @@
 <!-- ========================= PROFILE HEADER ========================= -->
 
 <h1 align="center">Hi 👋, I'm Daksh Rawat</h1>
-<h3 align="center">Associate Software Engineer Intern | Backend Developer | AI & Machine Learning Enthusiast</h3>
+<h3 align="center">Associate Software Engineer | Backend Developer | AI & Machine Learning Enthusiast</h3>
 
 
 
