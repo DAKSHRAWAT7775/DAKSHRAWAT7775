@@ -27,7 +27,7 @@ I look after PostgreSQL servers and build backend services with FastAPI. I'm now
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **Pulse**  | Read-only voice assistant that reports PostgreSQL server health | Python, FastAPI, faster-whisper, Bash |
+| [**Pulse**](https://github.com/DAKSHRAWAT7775/pulse) | Read-only voice assistant that reports PostgreSQL server health | Python, FastAPI, faster-whisper, Bash |
 | [**SkillScan**](https://github.com/DAKSHRAWAT7775/SkillScan) | Classifies resumes into 24 job categories and suggests missing skills | Python, DistilBERT, Ollama |
 
 ## Publications
