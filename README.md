@@ -2,7 +2,7 @@
 
 **Associate Software Engineer | Backend Development & Database Systems**
 
-I build backend services with Python, FastAPI and PostgreSQL, and use LangGraph to build AI agents that handle multi-step work. I also look after PostgreSQL servers, so database performance and reliability are part of how I build.
+I build backend services with Python, FastAPI and PostgreSQL and used LangGraph to build AI agents that handle multi-step work. I also look after PostgreSQL servers so database performance and reliability are part of how I build.
 
 ## What I work on
 
